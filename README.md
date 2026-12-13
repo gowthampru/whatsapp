@@ -160,7 +160,7 @@ Kubernetes cluster.
 
 1. **Fork** this repo on GitHub.
 2. In **hPanel → Websites → Create site**, pick **Web App** and
-   import your fork. Hostinger detects Next.js and Node 22.
+   import your fork. Hostinger detects Next.js and Node 26.
 3. Add your Supabase + Meta env vars on the **Review build settings**
    screen.
 4. Click **Deploy**. A test deploy of `main` went live in 1 minute.
